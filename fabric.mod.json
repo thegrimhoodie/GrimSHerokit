@@ -1,0 +1,13 @@
+{
+    "schemaVersion": 1,
+    "authors": [
+        "GrimHoodie"
+    ],
+    "environment": "*",
+    "id": "grimsherokit",
+    "version": "1.0.0",
+    "name": "Grim's Herokit",
+    "description": "A Palladium-based mod heavily inspired by FSang18’s Heroes and aims to add heroes, villains, and things that I enjoy from comics, films, and more. I am busy with high school and very soon college, so please be patient, and don’t expect updates to come quickly. ",
+    "icon": "logo.png",
+    "license": "All rights reserved"
+}
