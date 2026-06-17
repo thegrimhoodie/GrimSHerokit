@@ -765,20 +765,36 @@
                 ]
             }
         },
-        "Block": {
-                "type": "palladium:command",
-                "icon": "minecraft:potion",
-                "title": "Block",
-                "bar_color": "light_gray",
-                "hidden": false,
-                "hidden_in_bar": false,
-                "list_index": 1,
-                "gui_position": [0,-2],
-                "description": "With your Amazonian Strength, block any incoming damage",
-                "conditions": {
-                    "enabling": [],
-                    "unlocking": []
-                }
+        "Speed Upgrade 1": {
+            "type": "palladium:attribute_modifier",
+            "icon": "minecraft:feather",
+            "title": "Health Upgrade ",
+            "bar_color": "light_gray",
+            "hidden": false,
+            "hidden_in_bar": true,
+            "list_index": -1,
+            "gui_position": [
+                0,
+                0
+            ],
+            "description": "Through experience and combat, you have found yourself far tougher and can withstand far harder hits",
+            "attribute": "minecraft:generic.movement.speed",
+            "amount": 0.05,
+            "operation": 0,
+            "uuid": "52f12816-2b5b-11f1-ab33-325196e28f47",
+            "conditions": {
+                "enabling": [],
+                "unlocking": [
+                    {
+                        "type": "palladium:experience_level_buyable",
+                        "xp_level": 60,
+                        "flat_levels": true
+                    },
+                    {
+                    }
+                ]
             }
         }
-    }
+                }
+            }
+        
